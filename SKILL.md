@@ -15,7 +15,7 @@ I built this because most competitor reviews are channel audits. They tell you a
 2. One report that opens with the strategy in a sentence, then shows the evidence behind it.
 3. The real ads, saved as images and shown beside rivals' ads.
 
-## My rules
+## The rules
 
 These are the difference between a teardown someone can act on and one that reads well and misleads.
 
@@ -36,11 +36,11 @@ You need three things. If the user has given them, do not ask again.
 
 1. **The subject:** a brand and its main URL.
 2. **The reader:** who the teardown is for and where they compete. This sets which market matters most and how the takeaways are framed. If you do not know what the reader sells, say what you assumed.
-3. **A data budget.** My default is $1 total. A full three-market run has cost me about $0.40.
+3. **A data budget.** The default is $1 total. A full three-market run costs about $0.40.
 
 Pick 4 or 5 rivals from the live search results in each market. Do not carry one market's rivals into another: the brands that matter in the UK are not the ones that matter in Australia.
 
-Set-up is in `README.md`. The data endpoints I use, with prices and traps, are in `references/data-sources.md`.
+Set-up is in `README.md`. The data each lane needs, with prices and traps, is in `references/data-sources.md`.
 
 ## The method
 

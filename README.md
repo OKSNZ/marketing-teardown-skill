@@ -18,7 +18,7 @@ Give it a brand's URL and say who the teardown is for. It works out how that bra
 ## What you need
 
 - Claude Code.
-- A looot.ai account with a few dollars of credit, connected to Claude Code as an MCP server. A full run has cost me about $0.40. Another data provider works if you adapt `references/data-sources.md`.
+- A looot.ai account with a few dollars of credit, connected to Claude Code as an MCP server. A full run costs about $0.40. Another data provider works if you adapt `references/data-sources.md`.
 - Google Chrome and Node 22 or later, for the site code pass.
 - Python 3, for two small helper scripts. No packages to install.
 

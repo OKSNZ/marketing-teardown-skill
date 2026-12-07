@@ -87,4 +87,4 @@ Always state these limits:
 
 ## If you use REA
 
-I also use REA (Reverse Engineer Anything, `rea-agents` on npm) when I want a signed evidence record or need to analyse a site's JavaScript bundle. Point `rea inspect-web-page` at the same debug port with `--include-script-sources`. It keeps first-party scripts only and does not name third-party hosts, which is why the script above exists. REA needs Node 24.
+REA (Reverse Engineer Anything, `rea-agents` on npm) is worth adding when you want a signed evidence record or need to analyse a site's JavaScript bundle. Point `rea inspect-web-page` at the same debug port with `--include-script-sources`. It keeps first-party scripts only and does not name third-party hosts, which is why the script above exists. REA needs Node 24.

@@ -1,10 +1,10 @@
 # Data sources
 
-I run the paid lookups through looot (looot.ai), a pay-per-call data gateway, because one account covers every source below. Any provider with the same data will do. Provider names and prices change, so search the catalogue for the job each time and check the price before the first run. Never guess an endpoint name.
+The paid lookups run through looot (looot.ai), a pay-per-call data gateway, because one account covers every source below. Any provider with the same data will do. Provider names and prices change, so search the catalogue for the job each time and check the price before the first run. Never guess an endpoint name.
 
 ## What each lane needs
 
-| Job | What I use it for | Providers I have used | Rough cost per call |
+| Job | Used for | Providers | Rough cost per call |
 |---|---|---|---|
 | Google results for a query, set to a country | Live buyer searches; finding rivals; finding retailer listings | Serper | Fractions of a cent |
 | News search | Press in the last 12 months | Serper | Fractions of a cent |
@@ -17,9 +17,9 @@ I run the paid lookups through looot (looot.ai), a pay-per-call data gateway, be
 | TikTok and Instagram profiles and recent posts | Followers, posting pace, engagement | TikHub, ScrapeCreators | About 0.1 to 0.2 cents |
 | A page as clean text | Policy pages, product pages, press articles | Any free page reader | Free |
 
-A full three-market teardown has cost me about $0.40 in total.
+A full three-market teardown costs about $0.40 in total.
 
-## Traps I have hit
+## Traps
 
 - **Search volumes are banded.** 480, 590, 1,300 and so on are buckets. Report them as given and say they are banded. Do not read a small gap as a real difference.
 - **Modelled traffic is a model.** Ranked-keyword tools estimate visits from position and volume. Call it modelled every time.
