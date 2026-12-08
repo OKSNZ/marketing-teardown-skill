@@ -29,6 +29,7 @@ One page. It opens with the answer and works down to the evidence. A reader who 
 - Lead each section with the finding. The method goes at the bottom.
 - One number per claim, with its unit. Give the comparison beside it: "1,600 a month against 33,100 for the leader".
 - Every chart gets a sentence saying what it measures and which direction is good. Highlight the subject brand's rows.
+- In a comparison table, put the brands in the columns and one measure in each row. Never alternate brands down the rows. When two markets are compared, use one table per market.
 - Compare like with like. Same product, same pack, same currency. Do not convert currencies unless you cite the rate.
 - Put caveats beside the thing they qualify, in small type. Do not save them all for the end.
 - Ad counts are not like for like when one brand runs catalogue ads. Say so under the table.
