@@ -36,7 +36,7 @@ You need three things. If the user has given them, do not ask again.
 
 1. **The subject:** a brand and its main URL.
 2. **The reader:** who the teardown is for and where they compete. This sets which market matters most and how the takeaways are framed. If you do not know what the reader sells, say what you assumed.
-3. **A data budget.** The default is $1 total. A full three-market run costs about $0.40.
+3. **A data budget.** The default is 1 US dollar in total. A full three-market run costs about 40 cents.
 
 Pick 4 or 5 rivals from the live search results in each market. Do not carry one market's rivals into another: the brands that matter in the UK are not the ones that matter in Australia.
 
